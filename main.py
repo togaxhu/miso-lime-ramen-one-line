@@ -4,9 +4,10 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Simmer 500ml chicken stock, ginger, garlic and shiitake 10 min; "
-    "whisk in 1 tbsp miso, 1 tsp soy and chilli oil, cook fresh noodles "
-    "90 sec, top with jammy egg and scallion, squeeze lime over the fat."
+    "Simmer 500ml chicken stock, ginger, garlic, 3 shiitake 10 min; "
+    "off heat whisk 1 tbsp miso, 1 tsp soy, 1 tsp chilli oil, cook "
+    "fresh noodles 90 sec, top 6.5-min egg, scallions, squeeze lime "
+    "over fat."
 )
 
 
